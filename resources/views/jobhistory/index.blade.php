@@ -63,11 +63,11 @@
 
                             <td>
                                 <div class="d-flex justify-content-center gap-2">
-                                    <a href="{{ route('job_histories.edit', [$history->employee_id, $history->start_date]) }}" 
+                                    <a href="{{ route('jobhistory.edit', [$history->employee_id, $history->start_date]) }}" 
                                        class="btn btn-sm btn-icon btn-label-warning shadow-none">
                                         <i class="fa-solid fa-pen-to-square"></i>
                                     </a>
-                                    <form action="{{ route('job_histories.destroy', [$history->employee_id, $history->start_date]) }}" 
+                                    <form action="{{ route('jobhistory.destroy', [$history->employee_id, $history->start_date]) }}" 
                                           method="POST" onsubmit="return confirm('Hapus riwayat ini?')">
                                         @csrf @method('DELETE')
                                         <button type="submit" class="btn btn-sm btn-icon btn-label-danger shadow-none">
